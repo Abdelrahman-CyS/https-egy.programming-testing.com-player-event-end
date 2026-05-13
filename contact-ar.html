@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-M2CQDRFD');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPRIX Portal</title>
+    <link rel="icon" type="image/x-icon" href="assets/media/images/favicon_sprix.ico">
+    <link rel="stylesheet" href="assets/css/style-ar.css">
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M2CQDRFD"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <!-- Header Section -->
+    <header class="header">
+        <!-- Decorative Corner -->
+        <div class="corner-decoration">
+            <div class="corner-triangle corner-triangle-1"></div>
+            <div class="corner-triangle corner-triangle-2"></div>
+        </div>
+        
+        <div class="container">
+            <div class="header-content">
+                <h1 class="header-title">
+                    <img src="assets/media/images/SPRIX_logo.png" alt="SPRIX" class="sprix-header-logo"> بوابة
+                </h1>
+                <div class="header-logo">
+                    <img src="assets/media/images/MoETE_logo.png" alt="MoETE Logo" class="logo">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main content -->
+    <main class="main-content">
+        <!-- Contact Section -->
+        <section class="contact-page-section">
+            <div class="container">
+                <div class="contact-page-content">
+                    <div class="contact-content">
+                        <!-- Contact Information Section -->
+                        <div class="contact-info-section">
+                            <h3 class="section-title arabic-title">بيانات التواصل</h3>
+                            <div class="contact-info arabic-content">
+                                <div class="contact-details">
+                                    <div class="contact-item arabic-text">
+                                        <strong>البريد الإلكتروني:</strong>
+                                        <a href="mailto:Info@sprix-egy.com">Info@sprix-egy.com</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Contact Form Section -->
+                        <div class="contact-form-section">
+                            <h3 class="section-title arabic-title">استمارة التواصل</h3>
+                            <!-- Google Contact Form -->
+                            <div class="google-form-container">
+                                <div class="google-form-wrapper">
+                                    <iframe 
+                                        src="https://docs.google.com/forms/d/e/1FAIpQLSfU23xgR_hPS3Hltx3ibhX4WjuRQyAtXF7W5ve3tKKq4X9Q0Q/viewform?embedded=true" 
+                                        class="google-form-iframe"
+                                        id="google-form-iframe"
+                                        frameborder="0" 
+                                        marginheight="0" 
+                                        marginwidth="0">
+                                        Loading form...
+                                    </iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Back Button -->
+                    <div class="back-to-home">
+                        <button onclick="goBackToPreviousPage()" class="back-btn">العودة للصفحة السابقة ←</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer Section -->
+    <footer class="footer">
+        <!-- Decorative Corner (bottom right) -->
+        <div class="footer-corner-decoration">
+            <div class="footer-corner-triangle footer-corner-triangle-1"></div>
+            <div class="footer-corner-triangle footer-corner-triangle-2"></div>
+        </div>
+        
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info-block">
+                    <div class="footer-logo">
+                        <a href="https://sprix.inc/" target="_blank" rel="noopener noreferrer" class="sprix-logo-link">
+                            <img src="assets/media/images/SPRIX_logo.png" alt="SPRIX Logo" class="sprix-logo">
+                        </a>
+                    </div>
+
+                    <div class="footer-policy">
+                        <a href="assets/documents/policy-and-terms/fees-and-payment-terms.pdf" target="_blank" rel="noopener noreferrer" class="policy-link">Fees And Payment Terms</a>
+                    </div>
+
+                    <div class="footer-contact-details">
+                        <p class="footer-text">Address: Administrative Building P7, Cairo Festival City, NewCairo, Cairo, Egypt</p>
+                        <p class="footer-text">Email: <a href="mailto:tofaseg@sprix-pt.jp">tofaseg@sprix-pt.jp</a></p>
+                        <p class="footer-text">Contact Number (Egypt): +20-15-1542-8949</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smart back navigation function
+        function goBackToPreviousPage() {
+            // Check if there's a previous page in history
+            if (window.history.length > 1) {
+                window.history.back();
+            } else {
+                // Fallback to main page if accessed directly
+                window.location.href = 'confirmation.html';
+            }
+        }
+
+        // Simple Google Form load confirmation
+        window.addEventListener('load', function() {
+            const iframe = document.getElementById('google-form-iframe');
+            if (iframe) {
+                console.log('Google Form loaded with fixed dimensions');
+            }
+        });
+    </script>
+</body>
+</html>

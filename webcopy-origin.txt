@@ -1,0 +1,164 @@
+Uri: https://sprixportal.jp/
+File Name: C:\Downloaded Web Sites\sprixportal.jp\index.htm
+Content Type: text/html
+
+Uri: https://sprixportal.jp/assets/css/style-ar.css
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\css\style-ar.css
+Content Type: text/css
+
+Uri: https://sprixportal.jp/assets/css/style-en.css
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\css\style-en.css
+Content Type: text/css
+
+Uri: https://sprixportal.jp/assets/documents/policy-and-terms/fees-and-payment-terms.pdf
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\documents\policy-and-terms\fees-and-payment-terms.pdf
+Content Type: application/pdf
+
+Uri: https://sprixportal.jp/assets/documents/student/ar/البرمجة والذكاء الاصطناعيChapter1.pdf
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\documents\student\ar\البرمجة والذكاء الاصطناعيChapter1.pdf
+Content Type: application/pdf
+
+Uri: https://sprixportal.jp/assets/documents/student/ar/البرمجة والذكاء الاصطناعيChapter2.pdf
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\documents\student\ar\البرمجة والذكاء الاصطناعيChapter2.pdf
+Content Type: application/pdf
+
+Uri: https://sprixportal.jp/assets/documents/student/ar/البرمجة والذكاء الاصطناعيChapter3.pdf
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\documents\student\ar\البرمجة والذكاء الاصطناعيChapter3.pdf
+Content Type: application/pdf
+
+Uri: https://sprixportal.jp/assets/documents/student/ar/البرمجة والذكاء الاصطناعيChapter4.pdf
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\documents\student\ar\البرمجة والذكاء الاصطناعيChapter4.pdf
+Content Type: application/pdf
+
+Uri: https://sprixportal.jp/assets/documents/student/ar/البرمجة والذكاء الاصطناعيChapter5.pdf
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\documents\student\ar\البرمجة والذكاء الاصطناعيChapter5.pdf
+Content Type: application/pdf
+
+Uri: https://sprixportal.jp/assets/documents/student/ar/البرمجة والذكاء الاصطناعيChapter6.pdf
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\documents\student\ar\البرمجة والذكاء الاصطناعيChapter6.pdf
+Content Type: application/pdf
+
+Uri: https://sprixportal.jp/assets/documents/student/ar/البرمجة والذكاء الاصطناعيContents.pdf
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\documents\student\ar\البرمجة والذكاء الاصطناعيContents.pdf
+Content Type: application/pdf
+
+Uri: https://sprixportal.jp/assets/documents/student/en/Programming_and_Artificial_Intelligence_Chapter1.pdf
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\documents\student\en\Programming_and_Artificial_Intelligence_Chapter1.pdf
+Content Type: application/pdf
+
+Uri: https://sprixportal.jp/assets/documents/student/en/Programming_and_Artificial_Intelligence_Chapter10.pdf
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\documents\student\en\Programming_and_Artificial_Intelligence_Chapter10.pdf
+Content Type: application/pdf
+
+Uri: https://sprixportal.jp/assets/documents/student/en/Programming_and_Artificial_Intelligence_Chapter11.pdf
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\documents\student\en\Programming_and_Artificial_Intelligence_Chapter11.pdf
+Content Type: application/pdf
+
+Uri: https://sprixportal.jp/assets/documents/student/en/Programming_and_Artificial_Intelligence_Chapter12.pdf
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\documents\student\en\Programming_and_Artificial_Intelligence_Chapter12.pdf
+Content Type: application/pdf
+
+Uri: https://sprixportal.jp/assets/documents/student/en/Programming_and_Artificial_Intelligence_Chapter2.pdf
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\documents\student\en\Programming_and_Artificial_Intelligence_Chapter2.pdf
+Content Type: application/pdf
+
+Uri: https://sprixportal.jp/assets/documents/student/en/Programming_and_Artificial_Intelligence_Chapter3.pdf
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\documents\student\en\Programming_and_Artificial_Intelligence_Chapter3.pdf
+Content Type: application/pdf
+
+Uri: https://sprixportal.jp/assets/documents/student/en/Programming_and_Artificial_Intelligence_Chapter4.pdf
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\documents\student\en\Programming_and_Artificial_Intelligence_Chapter4.pdf
+Content Type: application/pdf
+
+Uri: https://sprixportal.jp/assets/documents/student/en/Programming_and_Artificial_Intelligence_Chapter5.pdf
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\documents\student\en\Programming_and_Artificial_Intelligence_Chapter5.pdf
+Content Type: application/pdf
+
+Uri: https://sprixportal.jp/assets/documents/student/en/Programming_and_Artificial_Intelligence_Chapter6.pdf
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\documents\student\en\Programming_and_Artificial_Intelligence_Chapter6.pdf
+Content Type: application/pdf
+
+Uri: https://sprixportal.jp/assets/documents/student/en/Programming_and_Artificial_Intelligence_Chapter7.pdf
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\documents\student\en\Programming_and_Artificial_Intelligence_Chapter7.pdf
+Content Type: application/pdf
+
+Uri: https://sprixportal.jp/assets/documents/student/en/Programming_and_Artificial_Intelligence_Chapter8.pdf
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\documents\student\en\Programming_and_Artificial_Intelligence_Chapter8.pdf
+Content Type: application/pdf
+
+Uri: https://sprixportal.jp/assets/documents/student/en/Programming_and_Artificial_Intelligence_Chapter9.pdf
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\documents\student\en\Programming_and_Artificial_Intelligence_Chapter9.pdf
+Content Type: application/pdf
+
+Uri: https://sprixportal.jp/assets/documents/student/en/Programming_and_Artificial_Intelligence_Contents.pdf
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\documents\student\en\Programming_and_Artificial_Intelligence_Contents.pdf
+Content Type: application/pdf
+
+Uri: https://sprixportal.jp/assets/media/images/favicon_sprix.ico
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\media\images\favicon_sprix.ico
+Content Type: image/vnd.microsoft.icon
+
+Uri: https://sprixportal.jp/assets/media/images/MoETE_logo.png
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\media\images\MoETE_logo.png
+Content Type: image/png
+
+Uri: https://sprixportal.jp/assets/media/images/QUERO_interface.png
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\media\images\QUERO_interface.png
+Content Type: image/png
+
+Uri: https://sprixportal.jp/assets/media/images/QUERO_interface_tutorial_thumbnail.png
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\media\images\QUERO_interface_tutorial_thumbnail.png
+Content Type: image/png
+
+Uri: https://sprixportal.jp/assets/media/images/QUERO_logo.png
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\media\images\QUERO_logo.png
+Content Type: image/png
+
+Uri: https://sprixportal.jp/assets/media/images/QUERO_mascot.png
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\media\images\QUERO_mascot.png
+Content Type: image/png
+
+Uri: https://sprixportal.jp/assets/media/images/SPRIX_LEARNING_logo.png
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\media\images\SPRIX_LEARNING_logo.png
+Content Type: image/png
+
+Uri: https://sprixportal.jp/assets/media/images/SPRIX_logo.png
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\media\images\SPRIX_logo.png
+Content Type: image/png
+
+Uri: https://sprixportal.jp/assets/media/images/TOFAS_explaination_thumbnail.png
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\media\images\TOFAS_explaination_thumbnail.png
+Content Type: image/png
+
+Uri: https://sprixportal.jp/assets/media/images/TOFAS_logo.png
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\media\images\TOFAS_logo.png
+Content Type: image/png
+
+Uri: https://sprixportal.jp/assets/media/images/TOFAS_test_instruction_thumbnail.png
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\media\images\TOFAS_test_instruction_thumbnail.png
+Content Type: image/png
+
+Uri: https://sprixportal.jp/assets/media/videos/QUERO_interface_tutorial.mp4
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\media\videos\QUERO_interface_tutorial.mp4
+Content Type: video/mp4
+
+Uri: https://sprixportal.jp/assets/media/videos/TOFAS_explaination.mp4
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\media\videos\TOFAS_explaination.mp4
+Content Type: video/mp4
+
+Uri: https://sprixportal.jp/assets/media/videos/TOFAS_test_instruction.mp4
+File Name: C:\Downloaded Web Sites\sprixportal.jp\assets\media\videos\TOFAS_test_instruction.mp4
+Content Type: video/mp4
+
+Uri: https://sprixportal.jp/contact-ar.html
+File Name: C:\Downloaded Web Sites\sprixportal.jp\contact-ar.html
+Content Type: text/html
+
+Uri: https://sprixportal.jp/textbook/student/ar.html
+File Name: C:\Downloaded Web Sites\sprixportal.jp\textbook\student\ar.html
+Content Type: text/html
+
+Uri: https://sprixportal.jp/textbook/student/en.html
+File Name: C:\Downloaded Web Sites\sprixportal.jp\textbook\student\en.html
+Content Type: text/html
+
